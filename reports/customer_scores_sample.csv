@@ -1,0 +1,21 @@
+customerID,Contract,tenure,MonthlyCharges,InternetService,PaymentMethod,churn_probability,risk_tier,segment,top_reasons,next_best_action,expected_net_value,contact,actually_churned
+5178-LMXOP,Month-to-month,1,95.1,Fiber optic,Electronic check,0.9427,High,"High risk, high value","tenure, Contract, TotalCharges",Welcome call from the customer success team,272.76,True,1
+0295-PPHDO,Month-to-month,1,95.45,Fiber optic,Electronic check,0.9402,High,"High risk, high value","tenure, Contract, TotalCharges",Welcome call from the customer success team,273.07,True,1
+1069-XAIEM,Month-to-month,1,85.05,Fiber optic,Electronic check,0.9322,High,"High risk, high value","tenure, Contract, TotalCharges",Welcome call from the customer success team,235.41,True,1
+9248-OJYKK,Month-to-month,1,76.45,Fiber optic,Electronic check,0.9129,High,"High risk, high value","Contract, tenure, TotalCharges",Offer a discounted 12 month contract,201.24,True,1
+5167-ZFFMM,Month-to-month,1,90.85,Fiber optic,Credit card (automatic),0.9103,High,"High risk, high value","tenure, Contract, TotalCharges",Welcome call from the customer success team,247.73,True,1
+2609-IAICY,Month-to-month,1,77.15,Fiber optic,Electronic check,0.906,High,"High risk, high value","Contract, tenure, TotalCharges",Offer a discounted 12 month contract,201.62,True,1
+9057-SIHCH,Month-to-month,3,96.6,Fiber optic,Electronic check,0.9005,High,"High risk, high value","Contract, tenure, avg_monthly_spend",Offer a discounted 12 month contract,263.14,True,1
+6857-VWJDT,Month-to-month,1,95.65,Fiber optic,Mailed check,0.9001,High,"High risk, high value","tenure, Contract, TotalCharges",Welcome call from the customer success team,259.96,True,1
+3006-XIMLN,Month-to-month,2,94.2,Fiber optic,Bank transfer (automatic),0.8984,High,"High risk, high value","tenure, Contract, avg_monthly_spend",Welcome call from the customer success team,254.65,True,1
+6861-XWTWQ,Month-to-month,7,99.25,Fiber optic,Electronic check,0.8963,High,"High risk, high value","Contract, tenure, MonthlyCharges",Offer a discounted 12 month contract,270.24,True,1
+2545-EBUPK,Month-to-month,2,84.05,Fiber optic,Electronic check,0.894,High,"High risk, high value","Contract, tenure, OnlineSecurity",Offer a discounted 12 month contract,220.52,True,0
+6230-BSUXY,Month-to-month,1,85.0,Fiber optic,Electronic check,0.893,High,"High risk, high value","tenure, Contract, TotalCharges",Welcome call from the customer success team,223.24,True,1
+0655-RBDUG,Month-to-month,7,98.05,Fiber optic,Bank transfer (automatic),0.8924,High,"High risk, high value","Contract, tenure, avg_monthly_spend",Offer a discounted 12 month contract,265.01,True,1
+6979-ZNSFF,Month-to-month,8,87.05,Fiber optic,Electronic check,0.8884,High,"High risk, high value","Contract, avg_monthly_spend, tenure",Offer a discounted 12 month contract,228.42,True,1
+2254-DLXRI,Month-to-month,1,79.15,Fiber optic,Mailed check,0.8863,High,"High risk, high value","tenure, Contract, TotalCharges",Welcome call from the customer success team,202.54,True,0
+5052-PNLOS,Month-to-month,3,105.35,Fiber optic,Bank transfer (automatic),0.8833,High,"High risk, high value","Contract, tenure, avg_monthly_spend",Offer a discounted 12 month contract,285.0,True,1
+8375-DKEBR,Month-to-month,1,69.6,Fiber optic,Electronic check,0.8795,High,"High risk, standard value","Contract, tenure, TotalCharges",Offer a discounted 12 month contract,170.38,True,1
+7181-BQYBV,Month-to-month,1,102.45,Fiber optic,Electronic check,0.8763,High,"High risk, high value","Contract, tenure, avg_monthly_spend",Offer a discounted 12 month contract,273.21,True,1
+2514-GINMM,Month-to-month,1,79.5,Fiber optic,Electronic check,0.8755,High,"High risk, high value","Contract, tenure, TotalCharges",Offer a discounted 12 month contract,200.58,True,1
+8161-QYMTT,Month-to-month,7,94.1,Fiber optic,Electronic check,0.8739,High,"High risk, high value","Contract, tenure, InternetService",Offer a discounted 12 month contract,246.05,True,0
