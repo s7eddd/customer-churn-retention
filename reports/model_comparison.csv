@@ -1,0 +1,5 @@
+model,cv_roc_auc,cv_roc_auc_std,cv_pr_auc
+Logistic Regression,0.8474,0.0117,0.6614
+XGBoost,0.8447,0.008,0.6587
+Random Forest,0.8436,0.0093,0.6555
+LightGBM,0.8419,0.0089,0.6546
