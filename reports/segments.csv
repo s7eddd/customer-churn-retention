@@ -1,0 +1,7 @@
+segment,customers,avg_churn_probability,actual_churn_rate,avg_monthly_charge
+"High risk, high value",166,0.75,0.705,86.474
+"High risk, standard value",39,0.717,0.744,50.322
+"Low risk, high value",327,0.108,0.125,92.091
+"Low risk, standard value",546,0.076,0.09,36.841
+"Medium risk, high value",212,0.442,0.425,88.281
+"Medium risk, standard value",119,0.422,0.403,42.347
