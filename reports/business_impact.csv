@@ -1,0 +1,6 @@
+strategy,customers_contacted,churners_reached,share_of_churners_reached,revenue_saved,offer_cost,net_benefit,revenue_at_risk
+Contact nobody,0,0,0.0,0.0,0.0,0.0,326578.8
+Contact everyone,1409,374,1.0,97973.64,70450.0,27523.64,326578.8
+Random 20% of customers,281,78,0.21,20736.36,14050.0,6686.36,326578.8
+Top 20% by churn score,281,185,0.49,51265.44,14050.0,37215.44,326578.8
+Model: positive expected value,621,301,0.8,85710.78,31050.0,54660.78,326578.8
