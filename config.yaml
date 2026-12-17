@@ -1,0 +1,20 @@
+# Settings for the churn and retention pipeline.
+
+data:
+  path: data/telco_customer_churn.csv
+  url: https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv
+  test_size: 0.2
+  random_state: 42
+
+cv_folds: 5
+
+# Business assumptions used for the retention plan. They are illustrative, not
+# real company figures, and can be changed here to test other scenarios.
+business:
+  value_horizon_months: 12   # revenue at risk = monthly charge x 12
+  offer_cost: 50             # cost of one retention offer, in dollars
+  offer_success_rate: 0.30   # share of contacted churners who stay because of the offer
+
+segments:
+  high_risk: 0.60            # churn probability at or above this is high risk
+  medium_risk: 0.30
